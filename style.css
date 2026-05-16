@@ -1,0 +1,31 @@
+body {
+  background-color: hsl(218, 22%, 67%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main-container {
+  background-color: white;
+  width: 800px;
+  height: 500px;
+  border-radius: 10px;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  margin-top: 50px;
+}
+.join-community {
+  background-color: hsl(204, 43%, 93%);
+  padding-left: 40px;
+}
+
+.bottom-container {
+  background-color: hsl(217, 100%, 34%);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.monthly-subscription {
+  background-color: hsl(180, 74%, 11%);
+}
+.why-us {
+  background-color: hsl(177, 12%, 30%);
+}
