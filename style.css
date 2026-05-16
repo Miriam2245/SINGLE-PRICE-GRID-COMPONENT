@@ -17,7 +17,11 @@ body {
   background-color: hsl(204, 43%, 93%);
   padding-left: 40px;
 }
-
+.heading {
+  font-size: 30px;
+  margin-top: 50px;
+  color: hsl(179, 62%, 43%);
+}
 .bottom-container {
   background-color: hsl(217, 100%, 34%);
   display: grid;
